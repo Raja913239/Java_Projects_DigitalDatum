@@ -27,6 +27,7 @@ class A{ // we can't make this outter class as Static..
 abstract class D{
 
     public abstract void shows();
+    public abstract void check();
 }
 public class Inner {
     public static void main(String [] args){
@@ -68,13 +69,18 @@ public class Inner {
         // Abstract Anonymous class
         // we all know we can't create a obj for Abstract class but here we are create object for anonymous class
         // for only one time we can use Anonymous class to change a behaviour without inheriting or overriding..
+        // we can do as many abstract class in anonymous classes..
         D objd = new D() 
         {
             public void shows(){
                 System.out.println("Show in Abstract Anonymous class./");
             }
+            public void check(){
+                System.out.println("Checked for abstract Anonymous class..");
+            }
         };
         objd.shows();
+        objd.check();
 
     }
 }
