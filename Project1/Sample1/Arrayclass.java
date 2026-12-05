@@ -1,3 +1,4 @@
+package Sample1;
 
 
 class Student{
