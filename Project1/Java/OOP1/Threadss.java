@@ -1,4 +1,4 @@
-package OOP1;
+package Java.OOP1;
 
 
 /*

@@ -1,4 +1,4 @@
-package Collections;
+package Java.Collections;
 
 import java.util.HashMap;
 import java.util.Map;

@@ -1,4 +1,4 @@
-package Streams;
+package Java.Streams;
 
 import java.util.*;
 

@@ -1,4 +1,4 @@
-package package1;
+package Java.package1;
 
 // package is a folder where we can have lot of class files and other folder will be avaliable inside. 
 

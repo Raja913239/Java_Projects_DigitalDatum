@@ -1,4 +1,4 @@
-package Sample1;
+package Java.Sample1;
 public class ClassA {
 
     public static void main(String [] args){

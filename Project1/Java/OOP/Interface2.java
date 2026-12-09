@@ -1,4 +1,4 @@
-package OOP;
+package Java.OOP;
 
 /*
 Funcational Interface which as only one abstract method only..

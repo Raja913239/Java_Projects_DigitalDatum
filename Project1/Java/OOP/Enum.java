@@ -1,4 +1,4 @@
-package OOP;
+package Java.OOP;
 
 /*
 Enum can have Conatant values or fields.

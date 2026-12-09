@@ -1,4 +1,4 @@
-package OOP1;
+package Java.OOP1;
 
 
 sealed class A extends Thread implements Runnable permits B,C{

@@ -1,4 +1,4 @@
-package OOP;
+package Java.OOP;
 
 /*
     // every class in java inheritance from Object class..

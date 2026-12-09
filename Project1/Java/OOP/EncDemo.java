@@ -1,4 +1,4 @@
-package OOP;
+package Java.OOP;
 class Human{
 
     private int age;
